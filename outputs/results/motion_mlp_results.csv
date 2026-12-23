@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Motion Only (MLP),Test,0.7734,0.7086,0.7085,0.718,0.7085

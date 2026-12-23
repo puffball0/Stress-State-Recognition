@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Upgraded Gated Fusion (Context-Aware),Test,0.7825,0.7014,0.702,0.7432,0.702

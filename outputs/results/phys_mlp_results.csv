@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Physiological Only (MLP),Test,0.6284,0.5021,0.5191,0.59,0.5191

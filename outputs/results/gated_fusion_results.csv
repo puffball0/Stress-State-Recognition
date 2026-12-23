@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Gated Fusion (Proposed),Test,0.7674,0.6683,0.6756,0.7484,0.6756

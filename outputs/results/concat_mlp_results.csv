@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Concat MLP (Ablation),Test,0.7583,0.6858,0.6785,0.7386,0.6785

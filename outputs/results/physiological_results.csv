@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Physiological Only (RF),Test,0.5076,0.3591,0.3996,0.4325,0.3996

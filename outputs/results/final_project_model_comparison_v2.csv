@@ -1,0 +1,7 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Physiological Only (RF),Test,0.5076,0.3591,0.3996,0.4325,0.3996
+Motion Only (RF),Test,0.7704,0.6773,0.6803,0.6986,0.6803
+Concatenation Baseline (RF),Test,0.7674,0.6682,0.6738,0.6973,0.6738
+Concat MLP (Ablation),Test,0.7583,0.6858,0.6785,0.7386,0.6785
+Gated Fusion (Proposed),Test,0.7674,0.6683,0.6756,0.7484,0.6756
+Upgraded Gated Fusion (Context-Aware),Test,0.7825,0.7014,0.702,0.7432,0.702

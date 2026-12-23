@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Late Fusion (MLP Soft Voting),Test,0.7523,0.6856,0.679,0.7208,0.679

@@ -1,0 +1,2 @@
+Model,Split,Accuracy,Macro F1,Balanced Accuracy,Precision,Recall
+Motion Only (RF),Test,0.7704,0.6773,0.6803,0.6986,0.6803
